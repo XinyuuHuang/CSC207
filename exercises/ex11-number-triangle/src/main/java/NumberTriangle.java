@@ -111,7 +111,7 @@ public class NumberTriangle {
     //       iterative version; a recursive version can use String#substring(1).
     NumberTriangle current = this;
 
-    for (int i = 1; i < path.length(); i++) {
+    for (int i = 0; i < path.length(); i++) {
       if (path.charAt(i) == 'l'){
         current = current.left;
       }  else if (path.charAt(i) == 'r'){
@@ -204,9 +204,9 @@ public class NumberTriangle {
       if (previousRow == null) {
         top = currentRow[0];
       } else {
-        for (int i = 1; i < previousRow.length; i++) {
-          previousRow[i].setLeft(previousRow[i]);
-          previousRow[i].setRight(previousRow[i + 1]);
+        for (int i = 0; i < previousRow.length; i++) {
+          previousRow[i].setLeft(currentRow[i]);
+          previousRow[i].setRight(currentRow[i + 1]);
         }
       }
       previousRow = currentRow;

@@ -1,5 +1,6 @@
 import java.util.Collections;
 import java.util.Iterator;
+import java.util.NoSuchElementException;
 
 /**
  * Exercise (Chapter 7: Collections) — making a class {@code Iterable}.
@@ -42,7 +43,7 @@ public class Week implements Iterable<String> {
     //           java.util.NoSuchElementException if none remain.
     //       Replace the empty iterator below with an instance of your class.
 
-    return new WeekIteractor();
+    return new WeekIterator();
   }
 
   private class WeekIterator implements Iterator<String> {
